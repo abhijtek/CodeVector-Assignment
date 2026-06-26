@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+
+back/node_modules
+back/.env
+
+front/node_modules
+front/dist
+front/.env
