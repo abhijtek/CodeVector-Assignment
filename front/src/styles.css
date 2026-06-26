@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080b12;
+}
+
+select {
+  width: 100%;
+  border: 1px solid rgb(51 65 85);
+  background: rgb(15 23 42);
+  color: white;
+  padding: 0.55rem 0.7rem;
+  outline: none;
+}
+
+select:focus {
+  border-color: rgb(34 211 238);
+}
+
+.control {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.control span {
+  font-size: 0.75rem;
+  color: rgb(148 163 184);
+}
+
+.icon-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border: 1px solid rgb(8 145 178);
+  background: rgb(14 116 144);
+  padding: 0.55rem 0.9rem;
+  color: white;
+  font-weight: 600;
+}
+
+.icon-button:hover:not(:disabled) {
+  background: rgb(21 94 117);
+}
+
+.icon-button:disabled {
+  cursor: not-allowed;
+  border-color: rgb(51 65 85);
+  background: rgb(30 41 59);
+  color: rgb(100 116 139);
+}
+
+.table-head {
+  white-space: nowrap;
+  padding: 0.85rem 1rem;
+  font-weight: 600;
+}
+
+.table-cell {
+  white-space: nowrap;
+  padding: 0.9rem 1rem;
+}
